@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+    ul { padding-left: 20px; }
+    li { padding: 5px; }
+    .form-group { margin-bottom: 10px; }
+    input { padding: 5px; }
+    #greetingResult { margin-top: 15px; font-weight: bold; color: green; }
+  </style>
+</head>
+<body>
+  <h1 id="mainTitle">Список дел</h1>
+  <ul id="todoList">
+    <li>Нарядить елку</li>
+    <li>Сделать зарядку</li>
+    <li>Прочитать книгу</li>
+    <li>Помыть посуду</li>
+    <li>Позвонить подружке</li>
+    <li>Сделать домашнее задание</li>
+  </ul>
+  <button id="btnTask1">Выполнить</button>
+  <hr>
+
+  <h2>Форма входа</h2>
+  <form id="myForm">
+    <div class="form-group">
+      <label for="username">Имя:</label>
+      <input type="text" id="username" name="username">
+    </div>
+    <div class="form-group">
+      <label for="password">Пароль:</label>
+      <input type="password" id="password" name="password">
+    </div>
+    <button type="submit" id="btnSubmit">Отправить</button>
+  </form>
+  <div id="greetingResult"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
